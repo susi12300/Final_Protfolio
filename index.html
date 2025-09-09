@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>MY PROTFOLIO</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+       <script src="script.js"></script>
+    </head>
+    <body>
+        <header>
+    <nav class="navbar">
+            <div class="logo">My portfolio</div>
+            <ul class='nav-links' id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        </header>
+        <section id="home"><img src="protfoliopic.jpg" alt="Sumithra">
+    <P>   <bold><big style="color:red;">SUMITHRA.R</big></bold><br>
+        BCA II Year<br> I am passionate about technology<br>,currently learning HTML,CSS, and Python.</p>
+        </section>
+        <section id="about" class="about">
+            <h2>About me</h2>
+            <div class="about-content">
+                
+                <p>I'm Sumithra, a 2-nd year BCA student at GTM College.I'm interested in web development and my goal is to become a programmer. </p>
+            </div>
+
+        </section>
+        <section id="projects" class="projects">
+            <h2>My Projects</h2>
+            <div class="projects-flex">
+                    <div class="projects-grid">
+                        <a href="project1.html" target="_blank" class="project-card">
+                            <h3>Project 1</h3>
+                            <p>Description :upcoming Event Webage <br> I created a simple HTML page to display an upcoming event.<br>It includes event details with heading and a picture.</p>
+                        </a>
+                        <a href="project2.html" target="_blank" class="project-card">
+                            <h3>Project 2</h3>
+                            <p>Description:I desinged a timetable using HTML tables.<br> It  displays subjects arranged by hour and day.</p>
+                        </a>
+                        
+                        <div></div>    
+                    </div>
+            </div>
+        </section>
+        </section>
+            
+        <section id="contact" class="contact">
+            <h2>Contact me</h2>
+            <form id="contact-form">
+                <input type="text" id="name" placeholder="Your Name" required><br>
+                <input type="email" id="email" placeholder="Your Email" required><br>
+                <textarea id="message" placeholder="Your Message"></textarea><br>
+                <button type="submit">submit</button>
+            </form>
+            <div id="form-message" style="color: green; margin-top: 10px; display: none;">Message sent!</div>
+    
+            </section>
+        </section>
+        <footer>
+            <p>&copy; 2025 My Portfolio</p>
+        </footer>
+
+    </body>
+</html>
